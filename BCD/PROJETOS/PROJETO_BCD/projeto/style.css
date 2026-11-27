@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #C8CACA;
+  background: color(display-p3 0.7856 0.7919 0.7933);
+}
+
+header {
+  background: rgba(55, 127, 159, 0.80);
+  background: color(display-p3 0.2902 0.4902 0.6118 / 0.80);
+  color: #ffffff;
+  padding: 30px 50px;
+}
+
+.loginCard{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form{
+  width: 520px;
+  margin: 100px;    
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.70);
+  background: color(display-p3 1 1 1 / 0.70);
+  box-shadow: 20px 20px 10px 0 rgba(0, 0, 0, 0.25);
+  box-shadow: 20px 20px 10px 0 color(display-p3 0 0 0 / 0.25);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container{
+  display: flex;
+  width: 410px;
+  height: 48px;
+  background-color: #7EB0CE;
+  border: 2px solid #a5a5a5; 
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  margin: 50px;
+}
+
+.container button {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: #111;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+  box-shadow: inset 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+}
+/* 
+.container button:active {
+  background-color: #ffffff;
+  border-radius: 12px;
+  z-index: 2; 
+  box-shadow: -2px 0 6px rgba(0, 0, 0, 0.15), inset 0 3px 4px -2px rgba(0, 0, 0, 0.15);
+  font-weight: 500;
+} */
+
+.container .tab.active {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: -2px 0 6px rgba(0, 0, 0, 0.15), inset 0 3px 4px -2px rgba(0, 0, 0, 0.15);
+}
+
+
+.container button{
+  width: 130px;
+  height: 45px;
+}
+
+.input{
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input input{
+  width: 410px;
+  height: 45px;
+  border-radius: 10px;
+  border: 2px solid #a5a5a5;
+}
+
+.formFooter{
+  margin: 30px 0px 100px;
+  display: flex;
+}
+
+.formFooter button{
+  margin-left: 150px;
+  padding: 15px 30px;
+  color: #ffffff;
+  background-color: #4A7D9C;
+  border: none;box-shadow: inset 0 2px 5px black;
+}
+
+.formFooter button:hover{
+  background-color: #4689b2;
+}
