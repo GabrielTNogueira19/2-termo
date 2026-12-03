@@ -12,7 +12,7 @@ body {
 
 header {
   background: rgba(55, 127, 159, 0.80);
-  background: color(display-p3 0.2902 0.4902 0.6118 / 0.80);
+  background: color(display-p3 0.2902 0.4902 0.6118 /1);
   color: #ffffff;
   padding: 30px 50px;
 }
@@ -23,7 +23,7 @@ header {
   justify-content: center;
 }
 
-form{
+.loginCard form{
   width: 520px;
   margin: 100px;    
   border-radius: 20px;
