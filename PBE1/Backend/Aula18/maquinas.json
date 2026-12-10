@@ -16,5 +16,11 @@
     "nome": "Torno CNC",
     "setor": "Usinagem",
     "status": "operacional"
+  },
+  {
+    "id": 5,
+    "nome": "Guilhotina",
+    "setor": "Corte",
+    "status": "operacional"
   }
 ]

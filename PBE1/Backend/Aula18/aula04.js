@@ -17,4 +17,8 @@ const dadosIniciais = [
     {id: 3, nome: "Torno CNC", setor: "Usinagem", status: "operacional"}
 ];
 
-salvarMaquinas(dadosIniciais);
+// salvarMaquinas(dadosIniciais);
+
+module.exports = {
+    salvarMaquinas
+}

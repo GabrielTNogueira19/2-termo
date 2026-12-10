@@ -1,4 +1,5 @@
-const { carregarDados } = require("./aula01");
+const { carregarDados } = require("./aula01"); 
+const { salvarMaquinas } = require("./aula04"); 
 
 function adicionarMaquinaComValidacao(novaMaquina) {
     const maquinas = carregarDados();
@@ -6,14 +7,17 @@ function adicionarMaquinaComValidacao(novaMaquina) {
     const idJaExiste = maquinas.some((m) => m.id === novaMaquina.id);
 
     if (idJaExiste) {
+
         console.error(`[Erro] Operacao cancelada. ja existe maquina com ID`);
-        
+        return false;
+
     }
 
     maquinas.push(novaMaquina);
     salvarMaquinas(maquinas);
     console.log(`[SUCESSO] Maquina ${novaMaquina.nome} adicionada com sucesso!`);
     return true;
+
 }
 
 adicionarMaquinaComValidacao({id: 1, nome: "Torno", setor: "Usinagem", status: "operacional"});
