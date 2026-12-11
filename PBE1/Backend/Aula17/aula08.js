@@ -35,3 +35,7 @@ function removerMaquina(id) {
     return true
 }
 
+removerMaquina(5);
+
+
+
