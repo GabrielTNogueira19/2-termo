@@ -28,21 +28,25 @@ function atualizarStatus(id, novoStatus) {
     // Preenche a variável "maquinas" com o conteúdo do arquivo "maquinas.js" através da função "carregarDados". 
     const maquinas = carregarDados();
     
-    
+    // Busca o id da máquina desejada na array máquinas.
     const maquina = maquinas.find((m) => m.id === id);
 
+    // Se não existir esse id na array exibe uma mensagem de aviso e a operação não será executada.
     if (!maquina) {
         console.warn(`[AVISO] Maquina com ID ${id} nao foi encontrada`);
         return false;
     }
 
+    // Caso o id exista transdorma o status anterior na variável "statusAnterior" e define o status como "novoStatus" recebido como parâmetro da função.
     const statusAnterior = maquina.status;
     maquina.status = novoStatus;
 
+    // Escreve no arquivo o conteúdo de "maquinas" junto a uma mensagem de confirmação. 
     salvarMaquinas(maquinas);
     console.log(`[SUCESSO] Maquina ID ${id} alterada: '${statusAnterior}' -> '${novoStatus}'`);
 
 }       
 
+// Realiza  o texte de alteração.
 console.log("=== Teste exercico 6: Atualizar Status ===");
 atualizarStatus(5, 'em manutencao');
