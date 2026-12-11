@@ -32,6 +32,7 @@ function atualizarMaquina(id, dadosAtualizados) {
     }
 
     maquinas[indice] = {
+        // ... Olha o array inicial no 1º caso e compara com o 2º, mesclando os dois, com base no 2º.
         ...maquinas[indice], 
         ...dadosAtualizados
     };
