@@ -20,5 +20,6 @@ function adicionarMaquinaComValidacao(novaMaquina) {
 
 }
 
-adicionarMaquinaComValidacao({id: 1, nome: "Torno", setor: "Usinagem", status: "operacional"});
-adicionarMaquinaComValidacao({id: 5, nome: "Guilhotina", setor: "Corte", status: "operacional"});
+// adicionarMaquinaComValidacao({id: 1, nome: "Torno", setor: "Usinagem", status: "operacional"});
+// adicionarMaquinaComValidacao({id: 5, nome: "Guilhotina", setor: "Corte", status: "operacional"});
+adicionarMaquinaComValidacao({id: 6, nome: "Guilhotina", setor: "Corte", status: "operacional"});

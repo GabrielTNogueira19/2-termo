@@ -13,12 +13,18 @@
   },
   {
     "id": 3,
-    "nome": "Torno CNC",
-    "setor": "Usinagem",
-    "status": "operacional"
+    "nome": "Prenca",
+    "setor": "estamparia",
+    "status": "em manutencao"
   },
   {
     "id": 5,
+    "nome": "Guilhotina",
+    "setor": "Corte",
+    "status": "em manutencao"
+  },
+  {
+    "id": 6,
     "nome": "Guilhotina",
     "setor": "Corte",
     "status": "operacional"
